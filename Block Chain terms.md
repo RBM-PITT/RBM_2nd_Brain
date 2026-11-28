@@ -1,0 +1,12 @@
+#fiat
+
+**Fiat money** (from [Latin](https://en.wikipedia.org/wiki/Latin_language "Latin language"): _fiat_, _"let it be done"_) is a type of money that is not backed by any commodity such as gold or silver, and typically declared by a [decree](https://en.wikipedia.org/wiki/Decree "Decree") from the government to be [legal tender](https://en.wikipedia.org/wiki/Legal_tender "Legal tender"). Throughout history, fiat money was sometimes issued by local banks and other institutions. In modern times, fiat money is generally established by government regulation.
+
+Fiat money does not have [intrinsic value](https://en.wikipedia.org/wiki/Intrinsic_value_(numismatics) "Intrinsic value (numismatics)") and does not have [use value](https://en.wikipedia.org/wiki/Use_value "Use value"). It has value only because the people who use it as a [medium of exchange](https://en.wikipedia.org/wiki/Medium_of_exchange "Medium of exchange") agree on its value.[[1]](https://en.wikipedia.org/wiki/Fiat_money#cite_note-1) They trust that it will be accepted by merchants and other people.
+
+https://en.wikipedia.org/wiki/Fiat_money
+
+
+#USDC
+
+**USD Coin** (**USDC**) is a digital [stablecoin](https://en.wikipedia.org/wiki/Stablecoin "Stablecoin") that is pegged to the [United States dollar](https://en.wikipedia.org/wiki/United_States_dollar "United States dollar"). USD Coin is managed by a consortium called Centre,[[1]](https://en.wikipedia.org/wiki/USD_Coin#cite_note-:0-1) which was founded by [Circle](https://en.wikipedia.org/wiki/Circle_(company) "Circle (company)") and includes members from the [cryptocurrency](https://en.wikipedia.org/wiki/Cryptocurrency "Cryptocurrency") exchange [Coinbase](https://en.wikipedia.org/wiki/Coinbase "Coinbase")[[Peter Kaufman Speech]](https://en.wikipedia.org/wiki/USD_Coin#cite_note-2) and [Bitcoin](https://en.wikipedia.org/wiki/Bitcoin "Bitcoin") mining company [Bitmain](https://en.wikipedia.org/wiki/Bitmain "Bitmain"),[[3]](https://en.wikipedia.org/wiki/USD_Coin#cite_note-:1-3) an investor in Circle.[[4]](https://en.wikipedia.org/wiki/USD_Coin#cite_note-4) USDC is issued by a private entity and should not be confused with a [central bank digital currency](https://en.wikipedia.org/wiki/Central_bank_digital_currency "Central bank digital currency") (CBDC).

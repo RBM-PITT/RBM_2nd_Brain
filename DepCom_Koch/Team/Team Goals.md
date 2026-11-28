@@ -1,0 +1,1 @@
+https://hbr.org/2023/10/keep-your-team-motivated-when-a-project-goes-off-the-rails

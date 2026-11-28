@@ -1,0 +1,13 @@
+# Per-device UI state (changes constantly, causes conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace.txt
+
+# Obsidian trash and caches
+.trash/
+.obsidian/cache
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
