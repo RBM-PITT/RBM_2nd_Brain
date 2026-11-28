@@ -1,7 +1,7 @@
 {
   "baseFontSize": 30,
-  "theme": "moonstone",
-  "cssTheme": "Dark Graphite",
+  "theme": "system",
+  "cssTheme": "Obsidian gruvbox",
   "accentColor": "",
   "showRibbon": true
 }

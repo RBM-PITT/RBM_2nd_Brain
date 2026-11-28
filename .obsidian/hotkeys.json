@@ -1,14 +1,9 @@
 {
-  "window:zoom-in": [
-    {
-      "modifiers": [],
-      "key": "F1"
-    }
-  ],
   "window:zoom-out": [
     {
       "modifiers": [],
       "key": "F2"
     }
-  ]
+  ],
+  "workspace:edit-file-title": []
 }
