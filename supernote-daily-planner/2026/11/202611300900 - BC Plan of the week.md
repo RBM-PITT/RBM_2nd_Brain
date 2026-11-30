@@ -9,3 +9,55 @@ Topics
 •
 
 ![[202611300900.png]]
+
+## Update 2026-11-30 11:16
+
+• Beaver Creek 2
+• safe by choice
+• Snow in Denver next week?
+→ People not familiar w/weather
+→ rental cars may not have
+5 Now tires or AWD
+→ Passenger traction bow
+AND/winter tires
+BC → Estimate schedules in month of
+December
+BC → Mufidat → WATER VAUEY Schedule
+Address and align w/Home an email
+BC → Kaitlyn response:B Cto check w/her
+BC → Beaver Creek 2 Need kick off
+Procedure; Brian to set up time
+to kick off w/Azaria
+Bc → how do we get ahead of
+FNTP and review schedule
+language 2
+Bc → How do we get staff aligned?
+Rob to do: Centennial Office Admin
+Ashley Rock
+Susan are Barrett
+DAVE (IT Guy)
+Software for Beth
+P6
+Pro core
+• IN eight
+• Smart Pm (Brian)
+• SharePoint Access
+• Teams
+• Estimate log
+RM → SET UP:
+working session with Beth, BC, MYRM
+ON Tuesday 1218 topic
+us in 6 LAVA then to build training
+material for template
+RM-leadership mtg on Dec 7#
+• worksheet sent to Brian
+n'or
+- Plan to distribute workload to MV
+Bc → soft & Hard logic in template
+• Define and train schedulers
+RM → SET UP Schedule Narrative
+Compliance Review → RM, BC, B Y, M V
+
+![[202611300900-update-20261130111630.png]]
+![[202611300900-update-20261130111630-2.png]]
+![[202611300900-update-20261130111630-3.png]]
