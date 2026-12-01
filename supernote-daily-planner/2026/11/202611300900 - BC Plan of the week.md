@@ -17,12 +17,12 @@ Topics
 • Snow in Denver next week?
 → People not familiar w/weather
 → rental cars may not have
-5 Now tires or AWD
-→ Passenger traction bow
-AND/winter tires
+	Snow tires or AWD
+→ Passenger traction law
+		AWD/winter tires
 BC → Estimate schedules in month of
 December
-BC → Mufidat → WATER VAUEY Schedule
+BC → Mufidat → WATER VALLEY Schedule
 Address and align w/Home an email
 BC → Kaitlyn response:B Cto check w/her
 BC → Beaver Creek 2 Need kick off
