@@ -14,36 +14,34 @@ Topics
 
 • Beaver Creek 2
 • safe by choice
-• Snow in Denver next week?
-→ People not familiar w/weather
-→ rental cars may not have
-	Snow tires or AWD
-→ Passenger traction law
-		AWD/winter tires
+	Snow in Denver next week?
+	→ People not familiar w/weather
+	→ rental cars may not have
+		Snow tires or AWD
+	→ Passenger traction law
+			AWD/winter tires
 BC → Estimate schedules in month of
 December
 BC → Mufidat → WATER VALLEY Schedule
-Address and align w/Home an email
+	Address and align w/Hamza email
 BC → Kaitlyn response:B Cto check w/her
 BC → Beaver Creek 2 Need kick off
 Procedure; Brian to set up time
 to kick off w/Azaria
-Bc → how do we get ahead of
-FNTP and review schedule
-language 2
+BC → how do we get ahead of FNTP and review schedule language?
 Bc → How do we get staff aligned?
 Rob to do: Centennial Office Admin
-Ashley Rock
-Susan are Barrett
-DAVE (IT Guy)
+	Ashley Rock
+	Susan are Barrett
+	DAVE (IT Guy)
 Software for Beth
-P6
-Pro core
-• IN eight
-• Smart Pm (Brian)
-• SharePoint Access
-• Teams
-• Estimate log
+	• P6
+	• Procore
+	• INeight
+	• SmartPM (Brian)
+	• SharePoint Access
+	• Teams
+	• Estimate log
 RM → SET UP:
 working session with Beth, BC, MYRM
 ON Tuesday 1218 topic
