@@ -43,18 +43,14 @@ Software for Beth
 	• Teams
 	• Estimate log
 RM → SET UP:
-working session with Beth, BC, MYRM
-ON Tuesday 1218 topic
-us in 6 LAVA then to build training
-material for template
+	working session with Beth, BC, MV, RM ON Tuesday 12/18 topic is using LAVA Run  to build training material for template
 RM-leadership mtg on Dec 7#
-• worksheet sent to Brian
-n'or
-- Plan to distribute workload to MV
-Bc → soft & Hard logic in template
-• Define and train schedulers
-RM → SET UP Schedule Narrative
-Compliance Review → RM, BC, B Y, M V
+	• worksheet sent to Brian
+	• Plan to distribute workload to MV
+
+BC → Soft & Hard logic in template
+	• Define and train schedulers
+RM → SETUP Schedule Narrative Compliance Review → RM, BC, B Y, M V
 
 ![[202611300900-update-20261130111630.png]]
 ![[202611300900-update-20261130111630-2.png]]
