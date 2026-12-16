@@ -1,4 +1,4 @@
-Notes on John's projects:
+**Notes on John's projects:**
 John named first futurist-in-residence of the Wichita library system
 Urban Library Council (Northeast US + Canada) presentation on January 15th
 CEO reached out after hearing about the library work
@@ -22,15 +22,15 @@ Deeper: holding builders accountable to stated values
 Advanced: prepared community members engaging as near-equals
 Jibo robot (2015 social robot, revived via Claude) to be used at library for “Ask a Futurist” sessions
 Podcast ramp-up also on the table as a faster-moving content vehicle
-Mapping Wichita’s AI Landscape
+**Mapping Wichita’s AI Landscape**
 No one currently has a clear picture of all AI-related groups in Wichita
 Known groups and status:
-Robert Bean’s Founders Table: Tuesday mornings, possibly merged with an AI club
-Newman University: two groups (power users + beginners)
-WSU: student-only AI club, runs competitions (competes with hackathons)
-Ramsey Jamil’s AI hackathons: likely ending due to lack of sponsorship and funding
-DevICT community: notable recent job losses in the dev space
-First step: compile a shared doc in Discord listing who’s meeting, where, and on what
+- Robert Feeney’s Founders Table: Tuesday mornings, possibly merged with an AI club
+- Newman University: two groups (power users + beginners)
+- WSU: student-only AI club, runs competitions (competes with hackathons)
+- Ramsey Jamil’s AI hackathons: likely ending due to lack of sponsorship and funding
+- DevICT community: notable recent job losses in the dev space
+TODO (Rob) : compile a shared doc in Discord listing who’s meeting, where, and on what
 Coordination Hub Vision
 Wichita has many AI initiatives but no central coordination point
 Same problem as nonprofits: 15 groups doing similar work without pooling resources
@@ -42,12 +42,12 @@ Target: non-technical/non-entrepreneur audience
 Likely hosted through DevICT
 Community Engagement and the Accord
 Goal: reach beyond tech/entrepreneur circles to general public
-Key insight: people engage with AI through what they already care about
+**Key insight: people engage with AI through what they already care about**
 Child safety, mental health, job security, elder protection from deepfakes
 Daylon (library patron, unhoused, CTE cert holder) became a beta tester volunteer after one conversation
 QR code / guerrilla outreach idea: place prompts in community spaces
 Coffee shops, barbershops, churches, laundromats, senior centers, YMCAs
-Byron’s coffee shop already receptive to being a “human connection preservation district”
+*Need more detail on exact shop* Byron’s coffee shop already receptive to being a “human connection preservation district”
 Libraries flagged by Urban Library Council as potential first human connection preservation districts
 Rotary series cited as proof of concept: unexpected turnout, non-members paid to attend
 People said “I didn’t know Wichita cared about this”
