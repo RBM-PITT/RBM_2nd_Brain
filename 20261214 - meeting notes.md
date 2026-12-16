@@ -60,13 +60,13 @@ Share notes and ideas in Discord channel between meetings
 Compile a list of Wichita AI groups in a shared Discord doc
 Map who's meeting, where, and what they're covering before deciding which to attend or engage.
 
-Revisit Byron about the Accord QR code sign-up
+TODO (John) Revisit the Accord QR code sign-up
 Coffee shop as a community onboarding point for the Accord; conversation was positive but needs follow-through.
 
-Coordinate intro between Nolan Darbaugh and the GII president at the Las Vegas conference
+TODO (John) Coordinate intro between Nolan Darbaugh and the GII president at the Las Vegas conference
 Both are speaking at the same event; use the connection to build a case for Stand Together / Next Ladder Ventures funding.
 
-Poll the group on rescheduling the 2027 Tuesday slot
+TODO (Michael) : Poll the group on rescheduling the 2027 Tuesday slot
 At least one attendee has recurring Tuesday conflicts due to volleyball.
 
 
